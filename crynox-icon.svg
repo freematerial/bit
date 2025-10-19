@@ -1,0 +1,23 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Crynox icon">
+  <defs>
+    <linearGradient id="g-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FFFF"/>
+      <stop offset="100%" stop-color="#89F6FF"/>
+    </linearGradient>
+    <filter id="f-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="b1"/>
+      <feGaussianBlur in="b1" stdDeviation="6" result="b2"/>
+      <feMerge>
+        <feMergeNode in="b2"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Neon ring background -->
+  <circle cx="128" cy="128" r="116" fill="#0A0A0A" stroke="url(#g-cyan)" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- Stylized C arc + eye -->
+  <path d="M168 70a76 76 0 1 0 0 116" stroke="url(#g-cyan)" stroke-width="14" stroke-linecap="round" fill="none" filter="url(#f-glow)"/>
+  <circle cx="168" cy="128" r="6" fill="url(#g-cyan)" filter="url(#f-glow)"/>
+</svg>

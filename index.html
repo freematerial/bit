@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0A0A0A" />
+    <meta name="description" content="CRYNOX — Where Shadows Can’t Hide. Cybersecurity with precision: pentesting, vulnerability assessment, security audits." />
+
+    <title>CRYNOX — Where Shadows Can’t Hide</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/svg+xml" href="crynox-icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <!-- Background layers -->
+    <div id="light-sweep" aria-hidden="true"></div>
+    <div id="cursor-glow" aria-hidden="true"></div>
+
+    <main>
+      <!-- Hero -->
+      <section id="hero" class="section hero">
+        <div class="container hero__inner">
+          <img class="hero__logo reveal" src="logo.svg" alt="CRYNOX logo" width="640" height="168" />
+          <h1 class="hero__title reveal" aria-label="Where Shadows Can't Hide">
+            <span>WHERE SHADOWS CAN’T HIDE</span>
+          </h1>
+          <p class="hero__subtitle reveal">We expose what hides beneath — securing your systems with precision.</p>
+          <div class="hero__cta reveal">
+            <a class="btn btn--primary" href="#contact" data-scroll>Get Secured</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Divider -->
+      <div class="divider" role="separator" aria-hidden="true"><span class="divider__glow"></span></div>
+
+      <!-- About -->
+      <section id="about" class="section about">
+        <div class="container">
+          <p class="about__line reveal">Crynox redefines digital defense.</p>
+          <p class="about__line reveal">We illuminate the vulnerabilities others overlook.</p>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="section services">
+        <div class="container services__grid">
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <!-- Shield/target icon -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.5" opacity="0.8" />
+                <path d="M12 3v2M12 19v2M3 12h2M19 12h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+                <circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </div>
+            <h3 class="card__title">PENETRATION TESTING</h3>
+            <p class="card__text">Simulating attacks to reveal your system’s true limits.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <!-- Radar icon -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9" stroke="currentColor" stroke-width="1.5" opacity="0.7"/>
+                <path d="M12 17a5 5 0 1 0 0-10" stroke="currentColor" stroke-width="1.5" opacity="0.7"/>
+                <path d="M12 13a1 1 0 1 0 0-2" stroke="currentColor" stroke-width="1.6"/>
+              </svg>
+            </div>
+            <h3 class="card__title">VULNERABILITY ASSESSMENT</h3>
+            <p class="card__text">Scanning deep, fixing fast.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <!-- Audit/Checklist icon -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="5" y="4" width="14" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M8 8h5M8 12h8M8 16h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="card__title">SECURITY AUDIT</h3>
+            <p class="card__text">Ensuring compliance and total integrity.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Visual Divider -->
+      <div class="divider" role="separator" aria-hidden="true"><span class="divider__glow"></span></div>
+
+      <!-- Contact -->
+      <section id="contact" class="section contact">
+        <div class="container contact__grid">
+          <div class="contact__form reveal">
+            <h2 class="section__title">CONTACT</h2>
+            <form id="contact-form" novalidate>
+              <label class="field">
+                <span class="field__label">Name</span>
+                <input class="field__input" type="text" name="name" autocomplete="name" required />
+              </label>
+
+              <label class="field">
+                <span class="field__label">Email</span>
+                <input class="field__input" type="email" name="email" autocomplete="email" required />
+              </label>
+
+              <label class="field">
+                <span class="field__label">Message</span>
+                <textarea class="field__input field__textarea" name="message" rows="5" required></textarea>
+              </label>
+
+              <button type="submit" class="btn btn--primary">Send</button>
+
+              <p id="form-status" class="form__status" role="status" aria-live="polite" hidden>
+                Thank you. We’ll be in touch.
+              </p>
+            </form>
+          </div>
+
+          <aside class="contact__aside reveal" aria-label="Contact information">
+            <div class="aside__block">
+              <h3 class="aside__title">EMAIL</h3>
+              <a class="link glow" href="mailto:contact@crynox.com">contact@crynox.com</a>
+            </div>
+            <div class="aside__block">
+              <h3 class="aside__title">SOCIAL</h3>
+              <nav class="social">
+                <a class="link glow" href="https://github.com/" target="_blank" rel="noreferrer noopener" aria-label="GitHub">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.486 2 12.021c0 4.427 2.865 8.184 6.839 9.504.5.092.682-.218.682-.485 0-.24-.01-1.037-.015-1.882-2.782.607-3.369-1.198-3.369-1.198-.455-1.157-1.111-1.466-1.111-1.466-.907-.62.069-.607.069-.607 1.003.071 1.531 1.037 1.531 1.037.892 1.537 2.341 1.093 2.91.836.091-.649.35-1.093.636-1.345-2.22-.254-4.555-1.114-4.555-4.956 0-1.095.39-1.992 1.03-2.693-.104-.254-.447-1.276.098-2.66 0 0 .84-.27 2.75 1.029a9.563 9.563 0 0 1 2.5-.337c.848.004 1.703.115 2.5.337 1.91-1.298 2.749-1.029 2.749-1.029.546 1.384.203 2.406.1 2.66.64.701 1.029 1.598 1.029 2.693 0 3.852-2.338 4.699-4.565 4.947.359.31.678.92.678 1.856 0 1.34-.012 2.418-.012 2.747 0 .269.18.58.688.481C19.138 20.2 22 16.447 22 12.021 22 6.486 17.523 2 12 2Z" fill="currentColor"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a class="link glow" href="https://linkedin.com/" target="_blank" rel="noreferrer noopener" aria-label="LinkedIn">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M6.94 8.5H4V20h2.94V8.5ZM5.47 7.19a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4ZM20 20h-2.93v-6.1c0-1.45-.03-3.32-2.02-3.32-2.02 0-2.33 1.58-2.33 3.22V20H9.8V8.5h2.81v1.57h.04c.39-.74 1.36-1.52 2.8-1.52 2.99 0 3.55 1.97 3.55 4.54V20Z" fill="currentColor"/>
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+              </nav>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2025 Crynox — Designed for those who see beyond shadows.</p>
+      </div>
+    </footer>
+  </body>
+</html>

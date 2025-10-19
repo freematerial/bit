@@ -1,0 +1,31 @@
+<svg width="720" height="180" viewBox="0 0 720 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CRYNOX logo">
+  <defs>
+    <linearGradient id="g-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FFFF"/>
+      <stop offset="100%" stop-color="#89F6FF"/>
+    </linearGradient>
+    <filter id="f-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b1"/>
+      <feGaussianBlur in="b1" stdDeviation="8" result="b2"/>
+      <feMerge>
+        <feMergeNode in="b2"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Symbol: stylized C as shield arc with inner eye -->
+  <g transform="translate(24,24)">
+    <!-- Outer arc -->
+    <path d="M120 12a108 108 0 1 0 0 132" stroke="url(#g-cyan)" stroke-width="18" stroke-linecap="round" fill="none" filter="url(#f-glow)"/>
+    <!-- Inner dot (eye) -->
+    <circle cx="120" cy="90" r="6.5" fill="url(#g-cyan)" filter="url(#f-glow)"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(240,100)">
+    <text x="0" y="0" font-family="Inter, 'Neue Montreal', Satoshi, system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" letter-spacing="8" fill="#B0B0B0" dominant-baseline="middle">
+      CRYNOX
+    </text>
+  </g>
+</svg>
